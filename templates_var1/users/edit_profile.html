@@ -40,6 +40,11 @@
         </div>
 
         <div class="form-field">
+            {{ form.email.label_tag }}
+            {{ form.email }}
+        </div>
+
+        <div class="form-field">
             {{ form.about.label_tag }}
             {{ form.about }}
         </div>
@@ -66,7 +71,7 @@
         {% endif %}
 
         <div class="form-actions">
-            <a href="/users/{{ user.id }}" class="cancel-button">Отмена</a>
+            <a href="/users/{{ user.id }}/" class="cancel-button">Отмена</a>
             <button type="submit" class="save-button">Сохранить</button>
         </div>
     </form>
